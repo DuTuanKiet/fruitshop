@@ -1,0 +1,25 @@
+# Node modules
+node_modules/
+
+# Build / Dist
+dist/
+build/
+
+# Env
+.env
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# VSCode
+.vscode/
+
+# Mac / Windows
+.DS_Store
+Thumbs.db
+
+# Optional: lock files
+package-lock.json
+yarn.lock
