@@ -1,0 +1,16 @@
+import { createApp } from 'vue'
+import { createPinia } from 'pinia'
+import App from './App.vue'
+import { Toaster } from 'vue-sonner'
+import router from './router'
+
+import '@fortawesome/fontawesome-free/css/all.min.css' 
+
+const app = createApp(App)
+
+app.component('Toaster', Toaster)
+
+app.use(createPinia())
+app.use(router)
+
+app.mount('#app')
